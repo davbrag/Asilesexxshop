@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="home.css">
+    
+    <title>Asile - Sex Shop</title>
+
+</head>
+<body>
+    <div class="announcement">FRETE GRÁTIS PARA COMPRAS ACIMA DE R$ 250 · ENTREGA DISCRETA</div>
+
+    <header class="header">
+        <nav class="nav" aria-label="Navegação principal">
+            <a href="#produtos">Novidades</a>
+            <a href="#categorias">Categorias</a>
+            <a href="#produtos">Mais vendidos</a>
+        </nav>
+
+        <a class="logo" href="#">asile<span>.</span></a>
+
+        <div class="actions">
+            <button class="icon-btn" aria-label="Buscar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="11" cy="11" r="6.5"></circle>
+                    <path d="M16 16l5 5"></path>
+                </svg>
+            </button>
+            <button class="icon-btn" aria-label="Minha conta">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="12" cy="8" r="3.5"></circle>
+                    <path d="M5.5 20c.7-4 3-6 6.5-6s5.8 2 6.5 6"></path>
+                </svg>
+            </button>
+            <button class="icon-btn" aria-label="Carrinho">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M3 4h2l2.2 11h9.9l2-8H6"></path>
+                    <circle cx="9" cy="19" r="1"></circle>
+                    <circle cx="17" cy="19" r="1"></circle>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-copy">
+                <div class="eyebrow">Nova coleção</div>
+                <h1>Prazer em todos os detalhes.</h1>
+                <p>Produtos selecionados para você explorar sensações, descobrir novas possibilidades e cuidar do seu bem-estar íntimo.</p>
+                <a class="primary-btn" href="#produtos">Ver novidades</a>
+            </div>
+            <div class="hero-art" aria-label="Produto em destaque">
+                <div class="hero-badge">Coleção<br>2026</div>
+            </div>
+        </section>
+
+        <section class="categories" id="categorias">
+            <div class="section-heading">
+                <h2>Categorias</h2>
+                <a href="#">Ver todas</a>
+            </div>
+            <div class="category-grid">
+                <a class="category-card" href="#">
+                    <div class="category-symbol"></div>
+                    <h3>Vibradores</h3>
+                    <span>+32 produtos</span>
+                </a>
+                <a class="category-card" href="#">
+                    <div class="category-symbol"></div>
+                    <h3>Lubrificantes</h3>
+                    <span>+18 produtos</span>
+                </a>
+                <a class="category-card" href="#">
+                    <div class="category-symbol"></div>
+                    <h3>Prazer em casal</h3>
+                    <span>+24 produtos</span>
+                </a>
+                <a class="category-card" href="#">
+                    <div class="category-symbol"></div>
+                    <h3>Bem-estar</h3>
+                    <span>+15 produtos</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="products" id="produtos">
+            <div class="section-heading">
+                <h2>Mais desejados</h2>
+                <a href="#">Ver coleção</a>
+            </div>
+            <div class="product-grid">
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="tag">NOVO</span>
+                        <button class="favorite" aria-label="Adicionar aos favoritos">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 5.9l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.4a5.5 5.5 0 0 0 0-7.8z"></path>
+                            </svg>
+                        </button>
+                        <div class="product-figure"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Vibrador Recarregável Aura</h3>
+                        <div class="product-bottom">
+                            <span class="price">R$ 189,90</span>
+                            <button class="add-btn" aria-label="Adicionar Aura ao carrinho">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="tag">MAIS VENDIDO</span>
+                        <button class="favorite" aria-label="Adicionar aos favoritos">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 5.9l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.4a5.5 5.5 0 0 0 0-7.8z"></path>
+                            </svg>
+                        </button>
+                        <div class="product-figure"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Massageador Velvet Touch</h3>
+                        <div class="product-bottom">
+                            <span class="price">R$ 149,90</span>
+                            <button class="add-btn" aria-label="Adicionar Velvet ao carrinho">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="tag">ORIGINAL</span>
+                        <button class="favorite" aria-label="Adicionar aos favoritos">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 5.9l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.4a5.5 5.5 0 0 0 0-7.8z"></path>
+                            </svg>
+                        </button>
+                        <div class="product-figure"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Kit Ritual em Casa</h3>
+                        <div class="product-bottom">
+                            <span class="price">R$ 129,90</span>
+                            <button class="add-btn" aria-label="Adicionar Kit ao carrinho">+</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <span class="tag">BESTSELLER</span>
+                        <button class="favorite" aria-label="Adicionar aos favoritos">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <path d="M20.8 4.8a5.5 5.5 0 0 0-7.8 0L12 5.9l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.4a5.5 5.5 0 0 0 0-7.8z"></path>
+                            </svg>
+                        </button>
+                        <div class="product-figure"></div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Lubrificante Rosé 100ml</h3>
+                        <div class="product-bottom">
+                            <span class="price">R$ 59,90</span>
+                            <button class="add-btn" aria-label="Adicionar lubrificante ao carrinho">+</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-brand">
+            <a class="logo" href="#">asile<span>.</span></a>
+            <p>Produtos íntimos escolhidos com cuidado, atendimento discreto e entrega para todo o Brasil.</p>
+        </div>
+        <div>
+            <h4>Institucional</h4>
+            <a href="#">Sobre nós</a>
+            <a href="#">Trocas e devoluções</a>
+            <a href="#">Privacidade</a>
+        </div>
+        <div>
+            <h4>Ajuda</h4>
+            <a href="#">Fale conosco</a>
+            <a href="#">Rastrear pedido</a>
+            <a href="#">Perguntas frequentes</a>
+        </div>
+    </footer>
+
+    <script>
+        const cartCount = document.getElementById("cartCount");
+        let count = 0;
+
+        document.querySelectorAll(".add-btn").forEach((button) => {
+            button.addEventListener("click", () => {
+                count += 1;
+                cartCount.textContent = count;
+                button.textContent = "✓";
+                setTimeout(() => {
+                    button.textContent = "+";
+                }, 800);
+            });
+        });
+
+        document.querySelectorAll(".favorite").forEach((button) => {
+            button.addEventListener("click", () => {
+                button.classList.toggle("active");
+                const svg = button.querySelector("svg");
+                svg.style.fill = button.classList.contains("active") ? "#ef4f79" : "none";
+                svg.style.stroke = button.classList.contains("active") ? "#ef4f79" : "currentColor";
+            });
+        });
+    </script>
+</body>
+</html>
